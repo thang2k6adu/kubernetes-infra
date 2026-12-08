@@ -37,7 +37,7 @@ data:
   VNPAY_REFUND_RECONCILIATION_MAX_PROCESSING_MINUTES: "60"
   VNPAY_REFUND_URL: https://sandbox.vnpayment.vn/merchant_webapi/api/transaction
   VNPAY_RETURN_URL: https://katech-gateway.kruzetech.dev/payment/api/ewallet/public/payments/vnpay/return
-  VNPAY_TMN_CODE: GTJUKS49
+  VNPAY_TMN_CODE: KJTVC7W8
 kind: ConfigMap
 metadata:
   creationTimestamp: null
