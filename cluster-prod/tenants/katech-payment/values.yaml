@@ -20,7 +20,9 @@ serviceAccount:
   automount: false
   annotations: {}
   name: ""
-podAnnotations: {}
+podAnnotations:
+  # Reloader (cluster-prod/core/reloader) tự rollout khi ConfigMap/Secret thay đổi.
+  reloader.stakater.com/auto: "true"
 podLabels: {}
 podSecurityContext:
   runAsNonRoot: true
