@@ -1,0 +1,6 @@
+# Stakater Reloader: tự rollout workload khi ConfigMap/Secret mà nó dùng thay đổi.
+# Chỉ tác động tới workload có annotation reloader.stakater.com/auto: "true".
+reloader:
+  autoReloadAll: false
+  # Ghi dấu thay đổi bằng annotation (khuyến nghị khi dùng ArgoCD), không chèn env var.
+  reloadStrategy: annotations
